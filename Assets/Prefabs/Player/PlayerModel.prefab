@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 5847285500134596572}
   - component: {fileID: 5539067874812656858}
   - component: {fileID: 8429711697891624220}
+  - component: {fileID: 8424907312482873199}
   m_Layer: 0
   m_Name: PlayerModel
   m_TagString: Untagged
@@ -212,3 +213,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMove
   speed: 14
+--- !u!114 &8424907312482873199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3427275392374104748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a60b79cc34964df4a9763878225e849d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthSystem
+  maxHealth: 100
+  minHealth: 0
