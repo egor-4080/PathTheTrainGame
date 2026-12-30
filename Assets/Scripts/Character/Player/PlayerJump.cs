@@ -42,6 +42,8 @@ public class PlayerJump : MonoBehaviour
     {
         if (_isJump == false)
         {
+            _rigidBody.linearVelocity = new Vector2(_rigidBody.linearVelocityX, _ySpeed.y);
+
             _timer = 0;
             _isJump = true;
             _ySpeed.y = startJumpSpeed;
