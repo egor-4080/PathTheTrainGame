@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 5847285500134596572}
   - component: {fileID: 5539067874812656858}
   - component: {fileID: 8429711697891624220}
+  - component: {fileID: 3972643368511749287}
   - component: {fileID: 8424907312482873199}
   m_Layer: 0
   m_Name: PlayerModel
@@ -155,7 +156,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 60
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -213,6 +214,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMove
   speed: 14
+--- !u!114 &3972643368511749287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3427275392374104748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b9eb4ec8b739b5498dfd0aee535a12a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerJump
+  interval: 0.1
+  startJumpSpeed: 10
+  accelerationShift: 1.8
 --- !u!114 &8424907312482873199
 MonoBehaviour:
   m_ObjectHideFlags: 0
